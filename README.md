@@ -4,7 +4,6 @@
 
 **Advanced Security Monitoring Suite — Real-Time AI Threat Detection + AI Chat Assistant**
 
-*Created by D4RK TIG3R*
 
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows&logoColor=white)](#)
 [![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)](#)
@@ -298,6 +297,5 @@ Proprietary — © D4RK TIG3R. All rights reserved unless otherwise licensed.
 
 <div align="center">
 
-**D4RK TIG3R**
 
 </div>
