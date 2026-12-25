@@ -1,0 +1,14 @@
+# Monitor-X v4.0 — Python dependencies
+# Tested on Python 3.9+
+
+PyQt5>=5.15.0
+PyQtChart>=5.15.0   # optional: enables charts on the AI Reports/System tabs (app degrades gracefully if missing)
+psutil>=5.9.0
+requests>=2.31.0
+
+# Notes:
+# - winreg, ctypes, subprocess, socket, threading, hashlib, csv, json, base64,
+#   platform, shutil, datetime, math, random are part of the Python standard
+#   library and do not need to be installed separately.
+# - This application is Windows-only (uses winreg + ctypes.windll for registry
+#   access, admin-rights checks, and process termination).
